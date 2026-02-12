@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Homework Callback</title>
+</head>
+<body>
+
+  <h2>Homework Callback Example</h2>
+  <div id="output"></div>
+
+  <script>
+    const outputDiv = document.getElementById("output");
+
+    // Function that takes a subject and a callback
+    function doHomework(subject, callback) {
+      outputDiv.innerHTML += `Homework done for ${subject}<br>`;
+      callback();
+    }
+
+    // Example callback function
+    function afterHomework() {
+      outputDiv.innerHTML += "Time for a break!<br>";
+    }
+
+    // Call the function
+    doHomework("Math", afterHomework);
+    doHomework("Science", () => {
+      outputDiv.innerHTML += "Great job finishing Science homework!<br>";
+    });
+  </script>
+
+</body>
+</html>

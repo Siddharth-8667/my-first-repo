@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Async Function Example</title>
+</head>
+<body>
+
+  <h2>Async Function Demo</h2>
+  <div id="output"></div>
+
+  <script>
+    const outputDiv = document.getElementById("output");
+
+    // Async function that waits 2 seconds
+    async function fetchUser() {
+      // Simulate delay using a Promise
+      await new Promise(resolve => setTimeout(resolve, 2000));
+      
+      // Log message after 2 seconds
+      outputDiv.innerHTML = "User data received";
+    }
+
+    // Call the async function
+    fetchUser();
+  </script>
+
+</body>
+</html>

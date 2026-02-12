@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Promise Example</title>
+</head>
+<body>
+
+  <h2>Promise Example</h2>
+  <div id="output"></div>
+
+  <script>
+    const outputDiv = document.getElementById("output");
+
+    // Create a Promise that resolves after 3 seconds
+    const downloadPromise = new Promise((resolve, reject) => {
+      setTimeout(() => {
+        resolve("Download Complete");
+      }, 3000); // 3000ms = 3 seconds
+    });
+
+    // Handle the resolved promise
+    downloadPromise.then(message => {
+      outputDiv.innerHTML = message;
+    });
+  </script>
+
+</body>
+</html>
